@@ -20,13 +20,13 @@ Commits the implementation plan produced by `/create-plan` to a dedicated branch
 
 ### Skill attribution (GitHub)
 
-Before posting the issue comment with `ghx`, read [`github-post-attribution/SKILL.md`](../github-post-attribution/SKILL.md) and append the **Posted with** footer for `SKILL_DIR` = `publish-plan`.
+Before posting the issue comment with `ghx`, read the `github-post-attribution` skill and append the **Posted with** footer for `SKILL_DIR` = `publish-plan`.
 
 ### Communication guidelines (outbound text)
 
 Before composing any text posted or drafted on the user's behalf, apply the `communication-guidelines` skill.
 
-Because `publish-plan` always runs within the `sdlc` pipeline, include the **SDLC phase footer** described in `github-post-attribution/SKILL.md` (prepend the `SDLC phase: plan (<FEAT-id> #<issue>)` line above the `Posted with` line).
+Because `publish-plan` always runs within the `sdlc` pipeline, include the **SDLC phase footer** described in the `github-post-attribution` skill (prepend the `SDLC phase: plan (<FEAT-id> #<issue>)` line above the `Posted with` line).
 
 ## Workflow
 
@@ -116,7 +116,7 @@ Once approved, this branch will be closed and development will proceed on a feat
 Posted with [publish-plan]({SKILL_FILE_URL}) (`SKILL_SHORT_SHA`)
 ```
 
-Resolve `SKILL_FILE_URL` and `SKILL_SHORT_SHA` per [`github-post-attribution/SKILL.md`](../github-post-attribution/SKILL.md).
+Resolve `SKILL_FILE_URL` and `SKILL_SHORT_SHA` per the `github-post-attribution` skill.
 
 Use `Related to #N` (not `Closes #N`) — the plan PR does not close the issue.
 

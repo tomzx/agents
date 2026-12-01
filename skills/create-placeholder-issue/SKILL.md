@@ -20,7 +20,7 @@ For top-down work where you start from a feature request, use `/create-issue`, w
 
 ### Skill attribution (GitHub)
 
-Before creating the issue, read [`github-post-attribution/SKILL.md`](../github-post-attribution/SKILL.md) and append the **Created with** footer for `SKILL_DIR` = `create-placeholder-issue` to the issue body.
+Before creating the issue, read the `github-post-attribution` skill and append the **Created with** footer for `SKILL_DIR` = `create-placeholder-issue` to the issue body.
 
 ### Communication guidelines (outbound text)
 
@@ -57,7 +57,7 @@ Before composing any text posted or drafted on the user's behalf, apply the `com
      - a visible one-line note that this is a placeholder auto-created for a pending SDLC feature, which a later pass will complete (this visible text also makes the duplicate search work),
      - an HTML comment marker `<!-- sdlc-placeholder:p<seq>-<slug> -->` recording the originating feature directory,
      - a reference to the feature directory path.
-   - Append the **Created with** attribution footer resolved from `github-post-attribution/SKILL.md`.
+   - Append the **Created with** attribution footer resolved from the `github-post-attribution` skill.
 
 6. **Create the issue.** Apply labels only if they already exist: prefer a `sdlc-placeholder` label if present (so placeholders are filterable), otherwise apply no labels.
    Do not create labels.

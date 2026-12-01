@@ -33,7 +33,7 @@ This review is static: it does not build or run the SDK, so behavior observed by
 
 ### Skill attribution (GitHub)
 
-Before posting to GitHub, read `../github-post-attribution/SKILL.md` and append the footer for `SKILL_DIR` = `review-sdk-changes`.
+Before posting to GitHub, read the `github-post-attribution` skill and append the footer for `SKILL_DIR` = `review-sdk-changes`.
 
 ### Communication guidelines (outbound text)
 

@@ -96,7 +96,7 @@ The store is user-global (outside any repo), not governed by `SDLC_DIR`, and nev
 
 ### Skill attribution (GitHub)
 
-Before posting any PR comment with `gh`, read [`github-post-attribution/SKILL.md`](../github-post-attribution/SKILL.md) and append the **Posted with** footer for `SKILL_DIR` = `handle-pr-reviewer-feedback`.
+Before posting any PR comment with `gh`, read the `github-post-attribution` skill and append the **Posted with** footer for `SKILL_DIR` = `handle-pr-reviewer-feedback`.
 
 ### Communication guidelines (outbound text)
 

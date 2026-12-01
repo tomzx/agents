@@ -19,7 +19,7 @@ This skill is standalone: it is the Discussion counterpart to `/create-issue` an
 
 ### Skill attribution (GitHub)
 
-Before creating the discussion with `createDiscussion`, read [`github-post-attribution/SKILL.md`](../github-post-attribution/SKILL.md) and append the **Created with** footer for `SKILL_DIR` = `create-discussion` to the discussion body.
+Before creating the discussion with `createDiscussion`, read the `github-post-attribution` skill and append the **Created with** footer for `SKILL_DIR` = `create-discussion` to the discussion body.
 The SDLC phase footer does not apply: a discussion is not issue-driven and has no issue number.
 
 ### Communication guidelines (outbound text)
@@ -115,7 +115,7 @@ Before composing any text posted or drafted on the user's behalf, apply the `com
       If there are no categories, stop and tell the user.
 5. **Compose the body and create the discussion.** Include a **Version** section with the default-branch version determined in step 2 for feature requests (omit for requests that are neither).
    Omit `--repo`-style flags: the mutation takes the repository node ID directly.
-   Append the attribution footer resolved per [`github-post-attribution/SKILL.md`](../github-post-attribution/SKILL.md):
+   Append the attribution footer resolved per the `github-post-attribution` skill:
    ```
    gh api graphql -f query='
    mutation($repoId:ID!,$categoryId:ID!,$title:String!,$body:String!){

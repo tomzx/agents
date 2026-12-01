@@ -37,7 +37,7 @@ A suspicion that was never tried is reported as unproven, never as a failure.
 
 ### Skill attribution (GitHub)
 
-Before posting to GitHub, read `../github-post-attribution/SKILL.md` and append the footer for `SKILL_DIR` = `adversarial-pr-review`.
+Before posting to GitHub, read the `github-post-attribution` skill and append the footer for `SKILL_DIR` = `adversarial-pr-review`.
 
 ### Communication guidelines (outbound text)
 
@@ -275,7 +275,7 @@ Then write `$PR_REVIEW_DIR/adversarial-pr-review.yaml` per `sdlc/references/shar
 
 Posting as a PR comment is decided by `should-post-to-github`.
 Run `~/.agents/scripts/should-post-to-github --repo "$REPO" --author "$PR_AUTHOR"`; if it exits 1, skip posting (the report is saved locally).
-If it exits 0, set `REPORT` to the report file's contents and `FOOTER` to the attribution footer per `../github-post-attribution/SKILL.md`, then post with the **Posting a review report** recipe in `skills/sdlc/references/shared.md` (`STEP="adversarial-pr-review"`).
+If it exits 0, set `REPORT` to the report file's contents and `FOOTER` to the attribution footer per the `github-post-attribution` skill, then post with the **Posting a review report** recipe in `skills/sdlc/references/shared.md` (`STEP="adversarial-pr-review"`).
 The recipe updates this step's existing comment on the PR (append or replace per `PR_REVIEW_POST_MODE`, default `replace`) instead of adding a new comment on every run.
 
 ### 10. Clean up

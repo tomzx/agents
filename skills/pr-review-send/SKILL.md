@@ -18,7 +18,7 @@ Posts individual PR review comments to GitHub by file and line number using the 
 
 ### Skill attribution (GitHub)
 
-Before each `pr-comment.py` invocation, read [`github-post-attribution/SKILL.md`](../github-post-attribution/SKILL.md) and append the **Posted with** footer for `SKILL_DIR` = `pr-review-send` to the `--comment` text.
+Before each `pr-comment.py` invocation, read the `github-post-attribution` skill and append the **Posted with** footer for `SKILL_DIR` = `pr-review-send` to the `--comment` text.
 
 ### Communication guidelines (outbound text)
 

@@ -19,7 +19,7 @@ For event-driven triage of a single issue (e.g., on issue open), invoke `/triage
 - If no argument is provided, operate on `$REPO`.
 - `gh` CLI authenticated with write access to the target repository
 - Repository in `owner/repo` format (`$1`), or omit to use the repository in the current working directory
-- Attribution footers on every comment posted to GitHub are handled inside `triage-issue` (per `skills/github-post-attribution/SKILL.md`)
+- Attribution footers on every comment posted to GitHub are handled inside `triage-issue` (per the `github-post-attribution` skill)
 
 ## Workflow
 

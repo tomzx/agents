@@ -83,7 +83,7 @@ Extract:
 **Manual-approval organizations**: if `OWNER` (case-insensitive) is `Shopify` or `shop`, set `MANUAL_APPROVAL_ORG=true`.
 When `MANUAL_APPROVAL_ORG=true`, run all checks and post/update the review comment as normal, but **never run `gh pr review --approve` automatically** (see step 8).
 
-Also resolve agents attribution for the review comment footer: read [`github-post-attribution/SKILL.md`](../github-post-attribution/SKILL.md) and compute `SKILL_COMMIT`, `SKILL_SHORT_SHA`, `SKILL_FILE_URL`, and `{BASE}` for `SKILL_DIR` = `quick-pr-review`.
+Also resolve agents attribution for the review comment footer: read the `github-post-attribution` skill and compute `SKILL_COMMIT`, `SKILL_SHORT_SHA`, `SKILL_FILE_URL`, and `{BASE}` for `SKILL_DIR` = `quick-pr-review`.
 Use the **Reviewed with** line and optional `{BASE}/issues/new` sub-line from that skill.
 
 Extract:
@@ -256,7 +256,7 @@ Reviewed with [quick-pr-review](SKILL_FILE_URL) (`SKILL_SHORT_SHA`)
 <sub>This should not have been approved? [Let me know]({BASE}/issues/new).</sub>
 ```
 
-Substitute `SKILL_FILE_URL`, `SKILL_SHORT_SHA`, and `{BASE}` per [`github-post-attribution/SKILL.md`](../github-post-attribution/SKILL.md).
+Substitute `SKILL_FILE_URL`, `SKILL_SHORT_SHA`, and `{BASE}` per the `github-post-attribution` skill.
 
 For each failing check, append a block after the bullet list:
 

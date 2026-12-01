@@ -244,4 +244,4 @@ The position must be based on and cite the sources, not asserted from prior beli
 
 A review subagent is dispatched automatically to run `/review-article` to audit the article for accuracy, clarity, structure, sourcing, audience fit, cross-article consistency, and style.
 When a `plan.md` was written, the review also checks the article against the plan (plan fidelity).
-The review subagent reads the review-article skill at `skills/review-article/SKILL.md` and the article just written, then reports its findings and verdict.
+The review subagent reads the `review-article` skill and the article just written, then reports its findings and verdict.

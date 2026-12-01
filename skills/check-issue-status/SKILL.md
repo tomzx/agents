@@ -26,7 +26,7 @@ To actually trigger a reported bug at runtime, use `reproduce-issue`.
 
 ### Skill attribution (GitHub)
 
-Before posting to GitHub, read `../github-post-attribution/SKILL.md` and append the footer for `SKILL_DIR` = `check-issue-status`.
+Before posting to GitHub, read the `github-post-attribution` skill and append the footer for `SKILL_DIR` = `check-issue-status`.
 
 ### Communication guidelines (outbound text)
 

@@ -32,7 +32,7 @@ This review is static: it does not call the API, so behavior observed against a 
 
 ### Skill attribution (GitHub)
 
-Before posting to GitHub, read `../github-post-attribution/SKILL.md` and append the footer for `SKILL_DIR` = `review-api-changes`.
+Before posting to GitHub, read the `github-post-attribution` skill and append the footer for `SKILL_DIR` = `review-api-changes`.
 
 ### Communication guidelines (outbound text)
 

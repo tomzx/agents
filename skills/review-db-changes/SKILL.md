@@ -35,7 +35,7 @@ Never run a destructive migration to review it, and never against a database who
 
 ### Skill attribution (GitHub)
 
-Before posting to GitHub, read `../github-post-attribution/SKILL.md` and append the footer for `SKILL_DIR` = `review-db-changes`.
+Before posting to GitHub, read the `github-post-attribution` skill and append the footer for `SKILL_DIR` = `review-db-changes`.
 
 ### Communication guidelines (outbound text)
 

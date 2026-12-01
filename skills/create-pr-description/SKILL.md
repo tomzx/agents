@@ -20,7 +20,7 @@ Generates a structured PR description from the current branch's diff against its
 
 ### Skill attribution (GitHub)
 
-Before returning the PR description, read [`github-post-attribution/SKILL.md`](../github-post-attribution/SKILL.md) and append the **Generated with** footer for `SKILL_DIR` = `create-pr-description` to the end of the description body.
+Before returning the PR description, read the `github-post-attribution` skill and append the **Generated with** footer for `SKILL_DIR` = `create-pr-description` to the end of the description body.
 This footer stays with the description when the user posts it to GitHub via `gh pr create` or `gh pr edit`.
 
 ### Communication guidelines (outbound text)
@@ -62,7 +62,7 @@ Generate PR description markdown
    ```
    ghx issue view $2 --repo $1
    ```
-3. Resolve agents attribution per [`github-post-attribution/SKILL.md`](../github-post-attribution/SKILL.md): compute `SKILL_COMMIT`, `SKILL_SHORT_SHA`, `SKILL_FILE_URL`, and `{BASE}` for `SKILL_DIR` = `create-pr-description`.
+3. Resolve agents attribution per the `github-post-attribution` skill: compute `SKILL_COMMIT`, `SKILL_SHORT_SHA`, `SKILL_FILE_URL`, and `{BASE}` for `SKILL_DIR` = `create-pr-description`.
 4. Generate the PR description following the output format below, substituting the resolved `SKILL_FILE_URL` and `SKILL_SHORT_SHA` into the footer.
 5. Return the result inside a markdown code block with each sentence on its own line.
    Do not line wrap the description; each paragraph/bullet should be a single long line.
@@ -94,7 +94,7 @@ Generate PR description markdown
 Generated with [create-pr-description](SKILL_FILE_URL) (`SKILL_SHORT_SHA`)
 ```
 
-Substitute `SKILL_FILE_URL` and `SKILL_SHORT_SHA` per [`github-post-attribution/SKILL.md`](../github-post-attribution/SKILL.md).
+Substitute `SKILL_FILE_URL` and `SKILL_SHORT_SHA` per the `github-post-attribution` skill.
 
 ## Example Usage
 

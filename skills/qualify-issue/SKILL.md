@@ -23,7 +23,7 @@ It stops when the issue is fully qualified or the reporter is unresponsive.
 
 ### Skill attribution (GitHub)
 
-Before posting any comment with `ghx`, read [`../github-post-attribution/SKILL.md`](../github-post-attribution/SKILL.md) and append the **Posted with** footer for `SKILL_DIR` = `qualify-issue`.
+Before posting any comment with `ghx`, read the `github-post-attribution` skill and append the **Posted with** footer for `SKILL_DIR` = `qualify-issue`.
 
 ### Communication guidelines (outbound text)
 

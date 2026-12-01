@@ -17,7 +17,7 @@ Reads the current PR description, computes what has changed since it was written
 
 ### Skill attribution (GitHub)
 
-Before returning the updated description, read [`github-post-attribution/SKILL.md`](../github-post-attribution/SKILL.md) and append the **Generated with** footer for `SKILL_DIR` = `update-pr-description`.
+Before returning the updated description, read the `github-post-attribution` skill and append the **Generated with** footer for `SKILL_DIR` = `update-pr-description`.
 
 ### Communication guidelines (outbound text)
 
@@ -89,7 +89,7 @@ Produce updated PR description markdown
 Bias strongly toward keeping existing text.
 Only change what the new commits have made inaccurate or incomplete.
 
-6. Resolve agents attribution per [`github-post-attribution/SKILL.md`](../github-post-attribution/SKILL.md): compute `SKILL_COMMIT`, `SKILL_SHORT_SHA`, `SKILL_FILE_URL`, and `{BASE}` for `SKILL_DIR` = `update-pr-description`.
+6. Resolve agents attribution per the `github-post-attribution` skill: compute `SKILL_COMMIT`, `SKILL_SHORT_SHA`, `SKILL_FILE_URL`, and `{BASE}` for `SKILL_DIR` = `update-pr-description`.
 
 7. Produce the updated description following the output format below, substituting the resolved `SKILL_FILE_URL` and `SKILL_SHORT_SHA` into the footer.
 
@@ -126,7 +126,7 @@ Do not add or remove sections unless the new commits require it.
 Updated with [update-pr-description](SKILL_FILE_URL) (`SKILL_SHORT_SHA`)
 ```
 
-Substitute `SKILL_FILE_URL` and `SKILL_SHORT_SHA` per [`github-post-attribution/SKILL.md`](../github-post-attribution/SKILL.md).
+Substitute `SKILL_FILE_URL` and `SKILL_SHORT_SHA` per the `github-post-attribution` skill.
 
 If the existing description already has a `Generated with` or `Updated with` footer, replace it with the new `Updated with` line.
 

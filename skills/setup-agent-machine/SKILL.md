@@ -75,7 +75,7 @@ Add a `# ` comment line above each entry holding the user's one-line description
 Create `indexes/` if missing.
 For every manifest entry, expand `/*` entries into concrete child directories.
 
-Index each directory by running `skills/index-directory/SKILL.md`, passing the directory as `$1` and `indexes/<name>.md` as `$2`.
+Index each directory by running the `index-directory` skill, passing the directory as `$1` and `indexes/<name>.md` as `$2`.
 When the user gave a one-line description during the interview, include it in the index's "What it is" line.
 
 On re-run, index a directory only if its index is missing or stale (`Last indexed` older than 30 days or the user says it changed significantly).

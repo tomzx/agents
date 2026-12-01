@@ -19,7 +19,7 @@ The sequence bootstraps the SDLC structure, configures automated issue triaging,
 - Working directory is the root of the repository (or `$1` is provided)
 - Network access for vulnerability database lookups and GitHub API calls
 - Read any files present under `.sdlc/context/` and apply any artifact style rules found there to produced documents
-- Follow `skills/github-post-attribution/SKILL.md` to resolve commit SHA and append attribution footers to every issue body and comment posted to GitHub
+- Follow the `github-post-attribution` skill to resolve commit SHA and append attribution footers to every issue body and comment posted to GitHub
 
 ## Pipeline Overview
 
@@ -176,7 +176,7 @@ For example, a file reported by both `analyze-git-churn` and `find-complexity-ho
 
 For each finding from Phase 4 that is rated **Critical** or **High** priority:
 
-1. Create a GitHub issue using `/create-issue` with (every issue body must include the **Created with** attribution footer per `github-post-attribution/SKILL.md`):
+1. Create a GitHub issue using `/create-issue` with (every issue body must include the **Created with** attribution footer per the `github-post-attribution` skill):
    - A title derived from the finding (e.g., "Security: Hardcoded secret in config.py" or "Dependencies: Critical CVE in requests")
    - A background section citing the health assessment skill that produced the finding
    - Acceptance criteria drawn from the skill's recommended action
@@ -190,7 +190,7 @@ For each finding from Phase 4 that is rated **Critical** or **High** priority:
 2. Apply a label indicating the finding source (e.g., `area:maintenance`, `security`, `tech-debt`).
 
 For **Medium** and **Low** priority findings, batch them into a single summary issue titled "Repository health: medium/low priority findings" with a checklist of all items.
-Create this issue using `/create-issue` so it includes the **Created with** attribution footer per `github-post-attribution/SKILL.md`.
+Create this issue using `/create-issue` so it includes the **Created with** attribution footer per the `github-post-attribution` skill.
 This keeps the backlog clean while preserving the findings.
 
 Skip this phase if no GitHub remote is configured.

@@ -15,7 +15,7 @@ Skills that post content to GitHub should append a small footer: link to the **i
 ## When to use
 
 - Any `gh` or `ghx` command that creates or updates issue/PR text visible on GitHub.
-- Invoked **by name** from other skills (e.g. "follow `skills/github-post-attribution/SKILL.md` before posting").
+- Invoked **by name** from other skills (e.g. "follow the `github-post-attribution` skill before posting").
 
 ## Resolve repository root, commit, and GitHub base URL
 

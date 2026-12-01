@@ -22,7 +22,7 @@ It does not modify the issue or create any branches.
 
 ### Skill attribution (GitHub)
 
-If posting a comment about a duplicate, read `../github-post-attribution/SKILL.md` and append the footer for `SKILL_DIR` = `check-duplicates`.
+If posting a comment about a duplicate, read the `github-post-attribution` skill and append the footer for `SKILL_DIR` = `check-duplicates`.
 
 ### Communication guidelines (outbound text)
 

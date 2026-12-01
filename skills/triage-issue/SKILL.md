@@ -19,7 +19,7 @@ Use it directly for event-driven triage on issue open, or for invocation from ot
 - `gh` CLI authenticated with write access to the target repository
 - An issue number (`$1`) to triage
 - Repository in `owner/repo` format (`$2`), or omit to use the repository in the current working directory
-- Follow `skills/github-post-attribution/SKILL.md` to resolve commit SHA and append attribution footers to every comment posted to GitHub
+- Follow the `github-post-attribution` skill to resolve commit SHA and append attribution footers to every comment posted to GitHub
 
 ## Workflow
 

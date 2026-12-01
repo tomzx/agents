@@ -36,7 +36,7 @@ That includes approach-level observations gathered at runtime (for example crite
 
 ### Skill attribution (GitHub)
 
-Before posting to GitHub, read `../github-post-attribution/SKILL.md` and append the footer for `SKILL_DIR` = `verify-pr`.
+Before posting to GitHub, read the `github-post-attribution` skill and append the footer for `SKILL_DIR` = `verify-pr`.
 
 ### Communication guidelines (outbound text)
 
@@ -335,7 +335,7 @@ mkdir -p /tmp/verify-pr-$PR_NUMBER/recordings
 
 #### CLI criteria -> `/record-asciinema`
 
-For each CLI criterion, read [`../record-asciinema/SKILL.md`](../record-asciinema/SKILL.md) and invoke it with:
+For each CLI criterion, read the `record-asciinema` skill and invoke it with:
 
 - `RECORD_SLUG` = a slug for the criterion (e.g. `verbose-flag`)
 - `RECORD_TITLE` = `PR #$PR_NUMBER: <criterion description>`
@@ -347,7 +347,7 @@ Collect the returned GIF/SVG/`.cast` path for each criterion.
 #### Web UI criteria -> `/record-playwright`
 
 First ensure the dev server is running inside the worktree (start it in the background, e.g. `npm run dev`).
-Then for each web UI criterion, read [`../record-playwright/SKILL.md`](../record-playwright/SKILL.md) and invoke it with:
+Then for each web UI criterion, read the `record-playwright` skill and invoke it with:
 
 - `RECORD_SLUG` = a slug for the criterion (e.g. `login-page`)
 - `RECORD_URL` = the route the criterion refers to (e.g. `http://localhost:3000/login`)
@@ -363,7 +363,7 @@ Kill the dev server before moving on.
 
 Upload all rendered assets (GIFs, PNGs, videos, or raw `.cast` fallbacks) via [`/attach-assets`](../attach-assets/SKILL.md), so demo binaries land on the repo's orphan asset branch instead of the PR branch's history:
 
-- Read [`../attach-assets/SKILL.md`](../attach-assets/SKILL.md) and invoke it with `TARGET` = `$PR_NUMBER --pr` and `FILES` = the files in `/tmp/verify-pr-$PR_NUMBER/recordings`.
+- Read the `attach-assets` skill and invoke it with `TARGET` = `$PR_NUMBER --pr` and `FILES` = the files in `/tmp/verify-pr-$PR_NUMBER/recordings`.
 - It writes the files under `$PR_NUMBER/` on the orphan branch (default `assets`) and returns raw URLs of the form `https://raw.githubusercontent.com/$REPO/assets/$PR_NUMBER/<filename>`.
 
 Reference the returned raw URLs inline in the report.

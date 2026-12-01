@@ -19,13 +19,13 @@ Creates a structured GitHub issue in the specified repository with background, p
 
 ### Skill attribution (GitHub)
 
-Before creating an issue with `gh issue create`, read [`github-post-attribution/SKILL.md`](../github-post-attribution/SKILL.md) and append the **Created with** footer for `SKILL_DIR` = `create-issue` to the issue body.
+Before creating an issue with `gh issue create`, read the `github-post-attribution` skill and append the **Created with** footer for `SKILL_DIR` = `create-issue` to the issue body.
 
 ### Communication guidelines (outbound text)
 
 Before composing any text posted or drafted on the user's behalf, apply the `communication-guidelines` skill.
 
-When this skill is invoked as part of an `sdlc` pipeline run, also include the **SDLC phase footer** described in `github-post-attribution/SKILL.md` (prepend the `SDLC phase: <phase> (<FEAT-id> #<issue>)` line above the `Created with` line).
+When this skill is invoked as part of an `sdlc` pipeline run, also include the **SDLC phase footer** described in the `github-post-attribution` skill (prepend the `SDLC phase: <phase> (<FEAT-id> #<issue>)` line above the `Created with` line).
 
 ## Formatting
 
@@ -150,7 +150,7 @@ When this skill is invoked as part of an `sdlc` pipeline run, also include the *
     EOF
     )" --label "<label1>" --label "<label2>"
     ```
-   Resolve `SKILL_FILE_URL` and the short SHA per [`github-post-attribution/SKILL.md`](../github-post-attribution/SKILL.md) before running the command.
+   Resolve `SKILL_FILE_URL` and the short SHA per the `github-post-attribution` skill before running the command.
    Omit all `--label` flags if no desired labels exist in the repository.
 8. **Post detailed code analysis as a follow-up comment** (if applicable).
    If the issue creation was informed by code analysis (files examined, codepaths traced, root-cause reasoning, relevant snippets), post that analysis as a comment on the newly created issue rather than including it in the body.

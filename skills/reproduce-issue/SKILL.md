@@ -27,7 +27,7 @@ Use `fix-issue` to continue with the fix, or call `create-implementation` direct
 
 ### Skill attribution (GitHub)
 
-Before posting to GitHub, read `../github-post-attribution/SKILL.md` and append the footer for `SKILL_DIR` = `reproduce-issue`.
+Before posting to GitHub, read the `github-post-attribution` skill and append the footer for `SKILL_DIR` = `reproduce-issue`.
 
 ### Communication guidelines (outbound text)
 
@@ -192,12 +192,12 @@ mkdir -p "$PROOF_DIR"
 Classify the change surface from the reproduction (mirrors `validate-implementation`'s classification):
 
 - **CLI bug** (the reproduction runs a CLI entry point, command, or script): identify the single command that triggers the bug.
-  Read [`../record-asciinema/SKILL.md`](../record-asciinema/SKILL.md) and invoke it with:
+  Read the `record-asciinema` skill and invoke it with:
   - `RECORD_SLUG` = `before-bug`
   - `RECORD_DIR` = `$PROOF_DIR`
   - `RECORD_COMMAND` = the triggering command
 - **Web UI bug** (the reproduction loads a route or page): identify the route URL and the dev server command.
-  Read [`../record-playwright/SKILL.md`](../record-playwright/SKILL.md) and invoke it with:
+  Read the `record-playwright` skill and invoke it with:
   - `RECORD_SLUG` = `before-bug`
   - `RECORD_DIR` = `$PROOF_DIR`
   - `RECORD_URL` = the route that exhibits the bug

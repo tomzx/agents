@@ -77,7 +77,7 @@ status: draft
 
 ## Self-Check
 
-Before handing off, check the plan against the **Structure** and **Sourcing** checks in [`../review-article/SKILL.md`](../review-article/SKILL.md):
+Before handing off, check the plan against the **Structure** and **Sourcing** checks in the `review-article` skill:
 
 - Structure: the sections form a logical progression to the takeaway, each section carries one idea, and a through-line connects them.
 - Sourcing: every section's claim has at least one credible source with a hyperlink, and opinions are distinguished from sourced facts.

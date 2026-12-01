@@ -18,7 +18,7 @@ On user approval it commits and pushes code changes; whether the reply comment i
 
 ### Skill attribution (GitHub)
 
-Before posting any PR comment with `gh`, read [`github-post-attribution/SKILL.md`](../github-post-attribution/SKILL.md) and append the **Posted with** footer for `SKILL_DIR` = `handle-pr-comment`.
+Before posting any PR comment with `gh`, read the `github-post-attribution` skill and append the **Posted with** footer for `SKILL_DIR` = `handle-pr-comment`.
 
 ### Communication guidelines (outbound text)
 

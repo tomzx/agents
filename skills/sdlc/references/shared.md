@@ -42,7 +42,7 @@ Use the `task` tool with a prompt that:
 Example subagent prompt for `create-plan`:
 
 ```
-Read the review-plan skill at skills/review-plan/SKILL.md and follow its instructions to review the plan artifact at .sdlc/features/N-<slug>/plan.md. Apply the shared SDLC conventions in skills/sdlc/references/shared.md. Write your findings to .sdlc/features/N-<slug>/review-plan.md and record telemetry per the shared conventions. Report your verdict (approved, changes-requested, or rejected) and a one-line summary per finding in your final message.
+Read the `review-plan` skill and follow its instructions to review the plan artifact at .sdlc/features/N-<slug>/plan.md. Apply the shared SDLC conventions in skills/sdlc/references/shared.md. Write your findings to .sdlc/features/N-<slug>/review-plan.md and record telemetry per the shared conventions. Report your verdict (approved, changes-requested, or rejected) and a one-line summary per finding in your final message.
 ```
 
 ### After the review returns

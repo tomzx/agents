@@ -31,7 +31,7 @@ Designed to be safe to run unattended: ambiguous conflicts and PRs that fail ver
 
 ### Skill attribution (GitHub)
 
-Before posting to GitHub, read `../github-post-attribution/SKILL.md` and append the footer for `SKILL_DIR` = `resolve-pr-conflicts`.
+Before posting to GitHub, read the `github-post-attribution` skill and append the footer for `SKILL_DIR` = `resolve-pr-conflicts`.
 Each sub-agent appends the same footer for its own PR comment.
 
 ### Communication guidelines (outbound text)
@@ -218,7 +218,7 @@ Steps:
         (fork: git push git@github.com:{HEAD_REPO}.git {LOCAL_BRANCH}:{HEAD_REF})
      - post a short comment via ghx pr comment {PR} --repo {REPO} with the list of
        resolved files and the resolve-pr-conflicts attribution footer
-       (see skills/github-post-attribution/SKILL.md). Never force-push.
+       (see the `github-post-attribution` skill). Never force-push.
 9. Return EXACTLY one line in this format, nothing else:
    VERDICT <status> | PR #{PR} | <short note>
    where <status> is one of: pushed, needs-manual, verify-failed, aborted, no-verify

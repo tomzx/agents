@@ -15,7 +15,7 @@ Replies to a comment on a GitHub issue with a relevant response drawn from the c
 
 ### Skill attribution (GitHub)
 
-Before posting any issue comment with `gh`, read [`github-post-attribution/SKILL.md`](../github-post-attribution/SKILL.md) and append the **Posted with** footer for `SKILL_DIR` = `handle-issue-comment`.
+Before posting any issue comment with `gh`, read the `github-post-attribution` skill and append the **Posted with** footer for `SKILL_DIR` = `handle-issue-comment`.
 
 ### Communication guidelines (outbound text)
 

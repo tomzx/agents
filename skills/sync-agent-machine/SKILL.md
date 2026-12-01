@@ -44,7 +44,7 @@ If a vanished path was a `/*` entry itself, keep the entry (its children may ret
 
 ### 4. Rebuild the indexes
 
-For every missing and stale directory, delegate to `skills/index-directory/SKILL.md`, passing the directory as `$1` and `indexes/<name>.md` as `$2`.
+For every missing and stale directory, delegate to the `index-directory` skill, passing the directory as `$1` and `indexes/<name>.md` as `$2`.
 Rebuild indexes one directory at a time and keep going past individual failures, reporting them at the end.
 
 ### 5. Check the context files

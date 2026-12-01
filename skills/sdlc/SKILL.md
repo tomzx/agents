@@ -567,7 +567,7 @@ If you commit/push manually, never `git add` these paths or `status-report.html`
 ### Status Report (entry: `status`)
 
 Delegate to the `sdlc-status` skill, which handles all reporting logic including the HTML dashboard script and text-based fallback.
-See `sdlc-status/SKILL.md` for details.
+See the `sdlc-status` skill for details.
 
 ### Linked-PR Guard (between phases)
 

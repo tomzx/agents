@@ -31,7 +31,7 @@ This review is static: it does not build or run the CLI, so a claim that needs t
 
 ### Skill attribution (GitHub)
 
-Before posting to GitHub, read `../github-post-attribution/SKILL.md` and append the footer for `SKILL_DIR` = `review-cli-changes`.
+Before posting to GitHub, read the `github-post-attribution` skill and append the footer for `SKILL_DIR` = `review-cli-changes`.
 
 ### Communication guidelines (outbound text)
 

@@ -31,7 +31,7 @@ After creation it posts a few inline context comments via `ghx` where the diff i
 
 ### Skill attribution (GitHub)
 
-Before creating the PR with `gh pr create`, read [`github-post-attribution/SKILL.md`](../github-post-attribution/SKILL.md) and append the **Created with** footer for `SKILL_DIR` = `create-pr` to the PR body.
+Before creating the PR with `gh pr create`, read the `github-post-attribution` skill and append the **Created with** footer for `SKILL_DIR` = `create-pr` to the PR body.
 
 ### Communication guidelines (outbound text)
 
@@ -303,7 +303,7 @@ Omit the section entirely if no proof was captured.
 Created with [create-pr]({SKILL_FILE_URL}) (`SKILL_SHORT_SHA`)
 ```
 
-Resolve `SKILL_FILE_URL` and `SKILL_SHORT_SHA` per [`github-post-attribution/SKILL.md`](../github-post-attribution/SKILL.md).
+Resolve `SKILL_FILE_URL` and `SKILL_SHORT_SHA` per the `github-post-attribution` skill.
 
 Use `Closes #N` to auto-close the issue on merge.
 Use `Related to #N` if the PR only partially addresses the issue.

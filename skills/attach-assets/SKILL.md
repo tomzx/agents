@@ -25,7 +25,7 @@ The assets are still in git history on that branch, so they are visible to every
 
 ## Skill attribution (GitHub)
 
-Before posting the comment or patching the body, read [`github-post-attribution/SKILL.md`](../github-post-attribution/SKILL.md) and append the **Posted with** footer for `SKILL_DIR` = `attach-assets` to the posted body.
+Before posting the comment or patching the body, read the `github-post-attribution` skill and append the **Posted with** footer for `SKILL_DIR` = `attach-assets` to the posted body.
 
 ## Path scheme
 
