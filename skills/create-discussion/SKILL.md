@@ -24,7 +24,7 @@ The SDLC phase footer does not apply: a discussion is not issue-driven and has n
 
 ### Communication guidelines (outbound text)
 
-Before composing any text posted or drafted on the user's behalf, apply [`communication-guidelines/SKILL.md`](../communication-guidelines/SKILL.md).
+Before composing any text posted or drafted on the user's behalf, apply the `communication-guidelines` skill.
 
 ## Formatting
 

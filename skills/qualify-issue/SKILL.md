@@ -27,7 +27,7 @@ Before posting any comment with `ghx`, read [`../github-post-attribution/SKILL.m
 
 ### Communication guidelines (outbound text)
 
-Before composing any text posted or drafted on the user's behalf, apply [`communication-guidelines/SKILL.md`](../communication-guidelines/SKILL.md).
+Before composing any text posted or drafted on the user's behalf, apply the `communication-guidelines` skill.
 
 ## Workflow
 

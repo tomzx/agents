@@ -22,7 +22,7 @@ Before each `pr-comment.py` invocation, read [`github-post-attribution/SKILL.md`
 
 ### Communication guidelines (outbound text)
 
-Before composing any text posted or drafted on the user's behalf, apply [`communication-guidelines/SKILL.md`](../communication-guidelines/SKILL.md).
+Before composing any text posted or drafted on the user's behalf, apply the `communication-guidelines` skill.
 
 ## Steps
 
@@ -30,7 +30,7 @@ Before composing any text posted or drafted on the user's behalf, apply [`commun
    ```
    cd $HOME/repos/git/personal-automation
    ```
-2. Compose each review comment, applying [`communication-guidelines/SKILL.md`](../communication-guidelines/SKILL.md) for concision (including the **Skill attribution** footer).
+2. Compose each review comment, applying the `communication-guidelines` skill for concision (including the **Skill attribution** footer).
 3. Decide whether to post: get the PR author with `ghx pr view <pr-number> --repo <owner>/<repo> --json | jq -r .author.login`, then run `~/.agents/scripts/should-post-to-github --repo "<owner>/<repo>" --author "<PR_AUTHOR>"`.
    If it exits 1, present the comments to the user and stop without posting.
 4. If it exits 0, post a review comment (`--comment` includes main text plus **Skill attribution** footer):

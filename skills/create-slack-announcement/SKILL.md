@@ -11,7 +11,7 @@ Drafts a Slack announcement in regular markdown so the output can be copied and 
 
 - A topic or context for the announcement (provided inline, from a file, or gathered from recent work)
 - If posting directly: **post-slack-message** skill available, plus `SLACK_TOKEN` in `.env`
-- Apply the shared communication guidelines in `skills/communication-guidelines/SKILL.md` when composing the announcement.
+- Apply the shared communication guidelines in the `communication-guidelines` skill when composing the announcement.
 
 ## Inputs
 

@@ -19,7 +19,7 @@ Produces a structured sprint retrospective by reviewing the past two weeks of da
 
 ### Communication guidelines
 
-Before writing the retrospective sections, apply [`communication-guidelines/SKILL.md`](../communication-guidelines/SKILL.md).
+Before writing the retrospective sections, apply the `communication-guidelines` skill.
 Kudos and improvement sections drift into prose most easily, so keep each bullet to one point.
 
 ## Steps

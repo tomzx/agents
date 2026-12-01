@@ -6,13 +6,18 @@ description: Shared guidelines for writing concise, high-signal outbound communi
 # Communication Guidelines
 
 Shared baseline for every piece of text the agent writes on the user's behalf, whether the agent posts it or returns it for the user to send.
+It also applies to the agent's own chat replies, so one file governs every surface.
 Other skills reference this file instead of restating concision and tone rules.
 This is a reference, not a workflow: no command to run and no artifact to produce.
 
+Read [`references/writing-rules.md`](references/writing-rules.md) together with this file every time you apply it.
+The two are always read as a pair, so the writing rules apply even when this skill is loaded only for its length budgets or channel notes.
+
 ## When to use
 
+- At the start of every session, so chat replies follow the same pattern as outbound text.
 - Any skill that composes text a human will read on GitHub, Slack, or email.
-- Loaded by name from other skills, for example "apply `skills/communication-guidelines/SKILL.md` before composing the body".
+- Loaded by name from other skills, for example "apply the `communication-guidelines` skill before composing the body".
 - Loaded directly when the user asks to post a comment, reply on a PR or issue, write a PR or issue description, or draft a message.
 
 ## Core principles
@@ -32,7 +37,7 @@ This is a reference, not a workflow: no command to run and no artifact to produc
 - Mark severity and optionality so the reader can prioritize, using MUST/SHOULD/MAY or an explicit "nit".
 - Assume competence and criticize the work, not the person.
 - For tone rewrites, use [`create-message`](../create-message/SKILL.md).
-- For the full catalog of patterns to remove (AI-favored words, filler, hedging, punctuation, and artificial patterns), apply [`references/writing-rules.md`](references/writing-rules.md).
+- The full catalog of patterns to remove (AI-favored words, filler, hedging, punctuation, and artificial patterns) is in [`references/writing-rules.md`](references/writing-rules.md), read together with this file.
 
 ## Length budgets
 

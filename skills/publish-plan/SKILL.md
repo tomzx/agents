@@ -24,7 +24,7 @@ Before posting the issue comment with `ghx`, read [`github-post-attribution/SKIL
 
 ### Communication guidelines (outbound text)
 
-Before composing any text posted or drafted on the user's behalf, apply [`communication-guidelines/SKILL.md`](../communication-guidelines/SKILL.md).
+Before composing any text posted or drafted on the user's behalf, apply the `communication-guidelines` skill.
 
 Because `publish-plan` always runs within the `sdlc` pipeline, include the **SDLC phase footer** described in `github-post-attribution/SKILL.md` (prepend the `SDLC phase: plan (<FEAT-id> #<issue>)` line above the `Posted with` line).
 

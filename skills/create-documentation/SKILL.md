@@ -11,7 +11,7 @@ Produces documentation for a feature or component organized according to the [Di
 **For detailed Divio guidance** (DO/DON'T lists, decision trees, per-type structures), consult the `divio-documentation` skill.
 This skill focuses on the production workflow: deciding which types to write and producing the output.
 
-Apply [`../communication-guidelines/SKILL.md`](../communication-guidelines/SKILL.md) to every sentence.
+Apply the `communication-guidelines` skill to every sentence.
 
 ## Prerequisites
 

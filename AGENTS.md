@@ -1,9 +1,6 @@
 # General
-* Be concise
-* Use plain language: short, direct sentences in the active voice, with common words over jargon and buzzwords.
-* Write literally, with no metaphors, idioms, or other figurative language the reader must decode.
-* Do not use em-dashes, use commas or parentheses instead
-* One sentence per line
+* At the start of each session, read the `communication-guidelines` skill and the writing rules it references, then apply both to everything you write, including chat replies and outbound text.
+* They are the single source for concision, tone, and prose rules, so do not restate them here.
 * Avoid running `find /` (or similarly broad filesystem scans) unless really necessary, as it is generally a waste of time; scope the search to a specific path or add a proper depth limit instead.
 * When a skill explicitly recommends running another skill as an upstream/prerequisite (for example create-article recommending research-article when sources are not yet gathered), and you choose not to follow that recommendation, you must say so and give your reasoning before proceeding, so it can be course-corrected. Surfacing the deviation after the fact is not sufficient.
 

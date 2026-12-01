@@ -23,7 +23,7 @@ Before creating an issue with `gh issue create`, read [`github-post-attribution/
 
 ### Communication guidelines (outbound text)
 
-Before composing any text posted or drafted on the user's behalf, apply [`communication-guidelines/SKILL.md`](../communication-guidelines/SKILL.md).
+Before composing any text posted or drafted on the user's behalf, apply the `communication-guidelines` skill.
 
 When this skill is invoked as part of an `sdlc` pipeline run, also include the **SDLC phase footer** described in `github-post-attribution/SKILL.md` (prepend the `SDLC phase: <phase> (<FEAT-id> #<issue>)` line above the `Created with` line).
 

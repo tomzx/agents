@@ -8,7 +8,7 @@ description: Summarize the past week of merged changes on the main/master branch
 Turn the last week of commits on the default branch into a short, stakeholder-friendly Slack message that the user can copy and paste directly into the Slack message box.
 
 The goal is communication, not a raw git log. Stakeholders care about *what changed for them*, not commit SHAs or refactor details. Translate engineering changes into plain language, lead with the highlights, drop noise, and attach a link to each item so readers can click through for details.
-Apply the shared communication guidelines in `skills/communication-guidelines/SKILL.md` when composing the update.
+Apply the shared communication guidelines in the `communication-guidelines` skill when composing the update.
 
 ## Steps
 

@@ -48,7 +48,7 @@ Draft from `plan.md` when one exists, so the article delivers the planned argume
 
 ## Formatting Rules
 
-- **Communication guidelines**: Read [`../communication-guidelines/SKILL.md`](../communication-guidelines/SKILL.md) before drafting and apply it to every sentence.
+- **Communication guidelines**: Read the `communication-guidelines` skill before drafting and apply it to every sentence.
   It owns the concision, tone, and machine-writing patterns to remove.
 - **One sentence per line**: Each sentence occupies its own line in the markdown source.
   This produces cleaner git diffs since changes to one sentence don't affect adjacent lines.
@@ -200,7 +200,7 @@ If no related articles exist in the repository, omit the "See also" section enti
 - Em-dash sentence structures; use commas or parentheses instead
 - Reaching for uncommon words when a simpler word means the same thing, while keeping technical terms where they fit
 - The banned terms listed in `banned-terms.txt` at the skills library root (one per line), unless one is genuinely the most appropriate term
-- The machine-writing patterns and other rules in [`../communication-guidelines/SKILL.md`](../communication-guidelines/SKILL.md)
+- The machine-writing patterns and other rules in the writing rules of the `communication-guidelines` skill
 
 ## Output Format
 

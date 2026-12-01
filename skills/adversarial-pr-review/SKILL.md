@@ -41,7 +41,7 @@ Before posting to GitHub, read `../github-post-attribution/SKILL.md` and append 
 
 ### Communication guidelines (outbound text)
 
-Before composing any text posted or drafted on the user's behalf, apply [`communication-guidelines/SKILL.md`](../communication-guidelines/SKILL.md).
+Before composing any text posted or drafted on the user's behalf, apply the `communication-guidelines` skill.
 
 ## Workflow
 
