@@ -9,7 +9,7 @@
   <a href="https://agentskills.io"><img src="https://img.shields.io/badge/format-Agent%20Skills-blue" alt="Agent Skills format"></a>
   <img src="https://img.shields.io/badge/content-Markdown%20skills-blue" alt="Markdown skills">
   <img src="https://img.shields.io/badge/platform-linux%20%7C%20macOS%20%7C%20Windows-lightgrey" alt="Platform">
-  <img src="https://img.shields.io/badge/skills-250-green" alt="Skill count">
+  <img src="https://img.shields.io/badge/skills-253-green" alt="Skill count">
 </p>
 
 ## What
@@ -264,6 +264,7 @@ Only `/pdlc` is directly invocable. The remaining skills are **internal sub-skil
 | `/sync-articles` | Batch-revise articles into conformance via parallel `create-article` jobs, then verify links, front matter, style, and AI tags. |
 | `/create-readme` | Generate a README with badges, feature list, and setup. |
 | `/review-readme` | Review a README against its template, badges, and getting-started path. |
+| `/changelog` | Write user-facing changelog entries: what to include, what to leave out, and how to word them. |
 | `/write-recent-work-and-needs-article` | Write a personal status article about recent work and needs. |
 
 ### Communication & Empathy
