@@ -36,6 +36,7 @@ The two are always read as a pair, so the writing rules apply even when this ski
 - Prefer a link to the artifact (issue, ADR, spec, dashboard) over re-explaining its content.
 - Mark severity and optionality so the reader can prioritize, using MUST/SHOULD/MAY or an explicit "nit".
 - Assume competence and criticize the work, not the person.
+- Ask a teammate with "we" ("Which route do we take?"), not as an outsider ("Which do you want?"), because the answer is a shared decision. Keep "you" for readers outside the team, such as an external reporter.
 - For tone rewrites, use [`create-message`](../create-message/SKILL.md).
 - The full catalog of patterns to remove (AI-favored words, filler, hedging, punctuation, and artificial patterns) is in [`references/writing-rules.md`](references/writing-rules.md), read together with this file.
 
@@ -107,6 +108,10 @@ I went ahead and made the change you suggested and also updated the tests.
 It should be pushed now."
 
 Thread reply, succinct: "Done: added the null guard and a regression test in abc1234."
+
+Question to a teammate, addressed as an outsider: "I would take the first route. Which do you want?"
+
+Question to a teammate, shared decision: "I would take the first route. Which do we want?"
 
 Slack message, too verbose: "Hey team, quick update on the migration work.
 Over the last few days I have been working through the schema changes and I am happy to report that the first phase is now complete.

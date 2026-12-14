@@ -56,6 +56,10 @@ It applies to every prose surface the agent writes: articles, documentation, PR 
 27. **"Not just X, but Y".** State the point directly instead.
 28. **Mannered prose.** Aphorisms, rhetorical fragments, personified code, and figurative verbs ("rides along", "stands on"). Say what you mean.
 
+## Pronouns
+
+29. **A question put to a teammate as an outsider.** A teammate's answer is a shared decision, so ask with "we" ("Which route do we take?") rather than "which do you want". Keep "you" when the reader is outside the team, such as an external reporter or a vendor.
+
 ## Worked example
 
 Before:
