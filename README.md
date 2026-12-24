@@ -9,7 +9,7 @@
   <a href="https://agentskills.io"><img src="https://img.shields.io/badge/format-Agent%20Skills-blue" alt="Agent Skills format"></a>
   <img src="https://img.shields.io/badge/content-Markdown%20skills-blue" alt="Markdown skills">
   <img src="https://img.shields.io/badge/platform-linux%20%7C%20macOS%20%7C%20Windows-lightgrey" alt="Platform">
-  <img src="https://img.shields.io/badge/skills-253-green" alt="Skill count">
+  <img src="https://img.shields.io/badge/skills-258-green" alt="Skill count">
 </p>
 
 ## What
@@ -117,6 +117,7 @@ Only `/pdlc` is directly invocable. The remaining skills are **internal sub-skil
 | `/review-goals` | Review goals for measurability, ownership, alignment, and focus. |
 | `/create-roadmap` | Sequence initiatives across Now/Next/Later horizons, aligned to goals. |
 | `/review-roadmap` | Review a roadmap for alignment, sequencing, focus, horizon discipline, and currency. |
+| `/search-leads-notion` | Search and verify new outreach leads, deduplicate them, and add them to the Notion CRM. |
 
 ### Domain Modeling
 
