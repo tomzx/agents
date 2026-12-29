@@ -22,7 +22,7 @@ Use `fix-issue` to continue with the fix, or call `create-implementation` direct
 - A GitHub issue number describing a bug
 - Git worktree support (`git worktree` available)
 - Read any files present under `.sdlc/context/` and apply any artifact style rules found there
-- For before/after visual proof (optional, best-effort): `asciinema` + renderer for CLI bugs, or Playwright for web UI bugs.
+- For before/after visual proof (optional, best-effort): `asciinema` + renderer for CLI bugs, or Blood Browser via Playwright for web UI bugs.
   If unavailable, the recording step is skipped silently.
 
 ### Skill attribution (GitHub)

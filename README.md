@@ -239,7 +239,7 @@ Only `/pdlc` is directly invocable. The remaining skills are **internal sub-skil
 | `/summarize-behavior-changes` | Summarize what a PR changes behaviorally (before/after, consumers affected, breaking changes); runs in parallel with assess-pr-risk. |
 | `/adversarial-pr-review` | Attack a PR adversarially: rank the most likely ways it breaks, then reproduce them with throwaway probes (`L3`/`L4`) and report `breaks`, `unproven`, or `holds`. |
 | `/record-asciinema` | Record a terminal/CLI demo with asciinema and render to GIF/SVG. |
-| `/record-playwright` | Capture web UI screenshots/video with Playwright across viewports. |
+| `/record-playwright` | Capture web UI screenshots/video with Playwright driving Blood Browser across viewports. |
 | `/deploy-pr` | Deploy merged changes, run smoke tests, verify rollback. |
 | `/ghx` | Browse issues and PRs with local disk caching, and post inline review comments, thread replies, and stashes. |
 | `/gh-stack` | Manage stacked PRs (create, push, submit, sync, rebase, merge) with the `gh stack` CLI extension. |

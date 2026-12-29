@@ -30,7 +30,7 @@ That includes approach-level observations gathered at runtime (for example crite
 - `git worktree` available
 - For CLI changes: `asciinema` plus a renderer (`agg` preferred).
   Provided by [`/record-asciinema`](../record-asciinema/SKILL.md).
-- For web UI changes: Playwright (Node or Python) with Chromium.
+- For web UI changes: Playwright (Node or Python) driving Blood Browser over CDP.
   Provided by [`/record-playwright`](../record-playwright/SKILL.md).
 - Read any files present under `.sdlc/context/` and apply any artifact style rules found there
 
@@ -494,7 +494,7 @@ fi
 | **Worktree creation fails** | Stop |
 | **Build fails** | Note it and stop; CI would typically catch this first. Do not report as a conformance finding |
 | **asciinema not available** | `/record-asciinema` returns nothing; capture CLI stdout/stderr as text, skip the GIF |
-| **Playwright/Chromium not available** | `/record-playwright` returns nothing; describe the web UI change in text, skip the screenshot |
+| **Playwright or Blood Browser not available** | `/record-playwright` returns nothing; describe the web UI change in text, skip the screenshot |
 | **Dev server won't start** | Skip web UI capture; note in the report and verify via unit tests where possible. Criteria that needed the server become Conforms (static only) if traced, else Not verified |
 | **No rendering tool available** | Upload raw `.cast` files with playback instructions |
 | **Upload fails** | Include command output as text in the comment |

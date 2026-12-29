@@ -101,7 +101,7 @@ This skill handles:
 - Creating a git worktree on a fix branch
 - Analyzing the codebase
 - Attempting reproduction
-- Recording a **before** video of the bug (asciinema for CLI, Playwright for web UI) and writing a manifest to `/tmp/<owner>/<repo>/<issue-id>/`
+- Recording a **before** video of the bug (asciinema for CLI, Blood Browser via Playwright for web UI) and writing a manifest to `/tmp/<owner>/<repo>/<issue-id>/`
 - Posting reproduction results as a comment on the issue
 
 If the bug cannot be reproduced, `reproduce-issue` posts a comment and stops.

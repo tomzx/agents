@@ -24,7 +24,7 @@ This skill validates the **implementation** on the branch with a single represen
 - If no argument is provided, use `$REPO` and link `$ISSUE_NUMBER`.
 - Implementation is complete on the current branch and tests pass (run `/create-implementation`, `/refactor-implementation`, and `/review-implementation` first).
 - The branch has commits ahead of the base branch.
-- For visual proof (best-effort): `asciinema` + renderer for CLI changes (via [`/record-asciinema`](../record-asciinema/SKILL.md)), or Playwright for web UI changes (via [`/record-playwright`](../record-playwright/SKILL.md)).
+- For visual proof (best-effort): `asciinema` + renderer for CLI changes (via [`/record-asciinema`](../record-asciinema/SKILL.md)), or Blood Browser via Playwright for web UI changes (via [`/record-playwright`](../record-playwright/SKILL.md)).
   If unavailable, the step is skipped with a clear note (the failure is never hidden, because the whole point of this skill is to produce proof).
 
 ## Workflow
@@ -182,7 +182,7 @@ To force a fresh capture, delete `$PROOF_DIR/captured-proof.json` first.
 | Mode | Response |
 |------|----------|
 | **No CLI or web surface** | Report `surface: none`; write no manifest; tell the user there is nothing to record and `create-pr` will omit proof |
-| **asciinema / Playwright unavailable** | Report which tool is missing; do not write a manifest; tell the user proof cannot be captured until it is installed |
+| **asciinema / Playwright / Blood Browser unavailable** | Report which tool is missing; do not write a manifest; tell the user proof cannot be captured until it is installed |
 | **Recording is empty or wrong** | Record again with `--overwrite` after fixing the command; only write the manifest once the take demonstrates the change |
 | **Dev server won't start** | Report the URL/command; skip web capture; do not write a web manifest |
 | **After capture fails (bug-fix pair)** | Keep the before asset; write `mode: bugfix-before-only` so `create-pr` embeds the before alone with a note |
